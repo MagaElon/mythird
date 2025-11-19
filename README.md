@@ -1,0 +1,2 @@
+# mythird
+Foundations of AI
